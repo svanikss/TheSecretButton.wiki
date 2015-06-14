@@ -1,9 +1,8 @@
-## Below will be tracking the updates to the mysterious button code
-
+## Below will be tracking the updates to The Secret Button website and program
 ---
 
 # Version 0.01 [Pre-Alpha]
 
-5/25/15 - Pre-Alpha Release
+6/13/15 
 
 * Initial Code is added
