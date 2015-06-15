@@ -6,3 +6,9 @@
 6/13/15 
 
 * Initial Code is added
+
+# Version 0.02 [Beta Release]
+
+6/14/15
+
+* Code is finalized and released to public
