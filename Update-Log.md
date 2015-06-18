@@ -12,3 +12,7 @@
 6/14/15
 
 * Code is finalized and released to public
+
+6/17/15
+
+* Code to image website is finalized and changed are committed to master branch
